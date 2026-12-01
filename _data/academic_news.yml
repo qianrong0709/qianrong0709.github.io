@@ -20,6 +20,20 @@ labels:
 
 # Each entry uses shared media with separate English and Chinese copy.
 entries:
+  - id: pocket-based-3d-review
+    date: '2026-12-01'
+    en:
+      date_label: December 2026
+      title: Review published online in Digital Discovery
+      summary: Our review of binding-environment representations and pocket adaptability in pocket-based 3D molecular generation is now online in <em>Digital Discovery</em>.
+    zh:
+      date_label: 2026 年 12 月
+      title: Digital Discovery 综述上线
+      summary: 我们关于基于口袋的三维分子生成的综述已在 <em>Digital Discovery</em> 上线，梳理了结合环境表征与口袋适应性方面的研究。
+    source: https://doi.org/10.1039/D6DD00558F
+    source_label: publication_source
+    doi: 10.1039/D6DD00558F
+
   - id: pocketgpt-publication
     date: '2026-07-15'
     en:

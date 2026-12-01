@@ -39,7 +39,7 @@
         </div>
       {% endif %}
       {% if entry.source %}
-        <p class="news-source"><a href="{{ entry.source }}">{{ news_labels[entry.source_label] }} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
+        <p class="news-source"><a href="{{ entry.source }}">{% if entry.doi %}DOI {{ entry.doi }}{% else %}{{ news_labels[entry.source_label] }}{% endif %} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
       {% endif %}
     </article>
   {% endfor %}
