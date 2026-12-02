@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="910" viewBox="0 0 1000 910" role="img" aria-labelledby="title desc">
+<title id="title">IL-17A 诱导 IL-24，限制 Th17 的部分输出</title>
+<desc id="desc">IL-17A 通过 IL-17RA 和 IL-17RC 激活 NF-κB，促进 IL-24 表达。IL-24 的功能抑制涉及 SOCS1 和 SOCS3，使 IL-17F 和 GM-CSF 降低。受体连接及胞内贡献仍需细化，不表示抑制 IL-17A 本身。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#287873"/></marker></defs>
+<rect width="1000" height="910" rx="24" fill="#f3f7f6"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#18363c">
+<text x="48" y="61" font-size="29" font-weight="700">Th17 细胞的部分信号调节回路</text>
+<text x="48" y="98" font-size="19" fill="#536a70">阅读示意 · 根据 Chong 等，2020，Figs.2–6 整理</text>
+<g fill="#fff" stroke="#c9dcda" stroke-width="2">
+<rect x="65" y="142" width="510" height="77" rx="13"/>
+<rect x="65" y="255" width="510" height="77" rx="13"/>
+<rect x="65" y="368" width="510" height="77" rx="13"/>
+<rect x="65" y="481" width="510" height="77" rx="13" fill="#ddefe8" stroke="#287873"/>
+<rect x="65" y="636" width="510" height="77" rx="13"/>
+<rect x="65" y="756" width="510" height="91" rx="13" fill="#e5edf6"/>
+</g>
+<g text-anchor="middle" font-size="25" font-weight="600">
+<text x="320" y="190">Th17 产生的 IL-17A</text>
+<text x="320" y="303">IL-17RA + IL-17RC</text>
+<text x="320" y="416">NF-κB p65 活化、入核</text>
+<text x="320" y="529">IL-24 表达</text>
+<text x="320" y="684">涉及 SOCS1 / SOCS3</text>
+<text x="320" y="795">IL-17F、GM-CSF 输出降低</text>
+</g>
+<text x="320" y="826" text-anchor="middle" font-size="18" fill="#536a70">不等于 IL-17A 本身被抑制</text>
+<g stroke="#287873" stroke-width="3" fill="none" marker-end="url(#arrow)">
+<path d="M320 221V246"/><path d="M320 334V359"/><path d="M320 447V472"/>
+<path d="M320 560V626" stroke-dasharray="6 7"/>
+<path d="M320 715V747"/>
+</g>
+<g font-size="19" fill="#536a70">
+<text x="611" y="289">Fig.2：受体表达与功能实验</text>
+<text x="611" y="402">Fig.5：信号与核转位</text>
+<text x="611" y="515">Fig.6：启动子结合与活性</text>
+<text x="611" y="667">Fig.4：补回、去除、干扰</text>
+</g>
+<rect x="602" y="551" width="346" height="76" rx="10" fill="#fff3dd"/>
+<text x="621" y="580" font-size="18" fill="#805e2a">虚线：功能连接得到支持；</text>
+<text x="621" y="607" font-size="18" fill="#805e2a">具体受体路径、胞内贡献待细化。</text>
+<text x="48" y="886" font-size="17" fill="#536a70">示意箭头不是直接分子接触；图中不包含所有 Th17 通路或所有 IL-24 功能。</text>
+</g></svg>

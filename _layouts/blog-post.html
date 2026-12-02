@@ -15,16 +15,20 @@ author_profile: true
     <div class="page__inner-wrap">
       <header class="blog-article-header">
         <a class="blog-back" href="{{ blog_url | relative_url }}"><span aria-hidden="true">←</span> {{ blog_text.back }}</a>
-        <p class="blog-kicker">{{ blog_text[post_kind] | default: blog_text.field }}</p>
+        {% unless page.minimal_meta %}<p class="blog-kicker">{{ blog_text[post_kind] | default: blog_text.field }}</p>{% endunless %}
         <h1 class="page__title" itemprop="headline">{{ page.title | escape }}</h1>
         <div class="blog-post-meta">
+          {% if page.minimal_meta %}
+            <time itemprop="datePublished" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y-%m-%d' }}</time>
+          {% else %}
           <span itemprop="author">{{ blog_text.author }}</span>
           <span>{{ blog_text.published }} <time itemprop="datePublished" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y-%m-%d' }}</time></span>
           {% if page.last_modified_at %}
             <span>{{ blog_text.updated }} <time itemprop="dateModified" datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: '%Y-%m-%d' }}</time></span>
           {% endif %}
+          {% endif %}
         </div>
-        {% if page.tags.size > 0 %}
+        {% if page.tags.size > 0 and page.minimal_meta != true %}
           <ul class="blog-post-tags" aria-label="{{ blog_text.tags }}">
             {% for tag in page.tags %}<li>{{ tag | escape }}</li>{% endfor %}
           </ul>

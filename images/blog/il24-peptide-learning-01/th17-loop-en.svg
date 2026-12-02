@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="930" viewBox="0 0 1000 930" role="img" aria-labelledby="title desc">
+<title id="title">IL-17A induces IL-24 to limit selected Th17 outputs</title>
+<desc id="desc">IL-17A signals through IL-17RA and IL-17RC, activates NF-kappaB and promotes IL-24 expression. IL-24-mediated suppression involves SOCS1 and SOCS3 and reduces IL-17F and GM-CSF outputs. The receptor connection and intracellular contribution remain to be resolved. This does not mean that IL-17A itself is suppressed.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#287873"/></marker></defs>
+<rect width="1000" height="930" rx="24" fill="#f3f7f6"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#18363c">
+<text x="48" y="61" font-size="29" font-weight="700">A regulatory circuit controlling Th17 output</text>
+<text x="48" y="98" font-size="19" fill="#536a70">Reading schematic based on Chong et al., 2020, Figs. 2–6</text>
+<g fill="#fff" stroke="#c9dcda" stroke-width="2">
+<rect x="65" y="142" width="510" height="77" rx="13"/>
+<rect x="65" y="255" width="510" height="77" rx="13"/>
+<rect x="65" y="368" width="510" height="77" rx="13"/>
+<rect x="65" y="481" width="510" height="77" rx="13" fill="#ddefe8" stroke="#287873"/>
+<rect x="65" y="636" width="510" height="77" rx="13"/>
+<rect x="65" y="756" width="510" height="91" rx="13" fill="#e5edf6"/>
+</g>
+<g text-anchor="middle" font-size="25" font-weight="600">
+<text x="320" y="190">IL-17A produced by Th17 cells</text>
+<text x="320" y="303">IL-17RA + IL-17RC</text>
+<text x="320" y="401">NF-κB p65 activation</text>
+<text x="320" y="431">and nuclear entry</text>
+<text x="320" y="529">IL-24 expression</text>
+<text x="320" y="684">SOCS1 / SOCS3 involvement</text>
+<text x="320" y="795">Reduced IL-17F and GM-CSF</text>
+</g>
+<text x="320" y="826" text-anchor="middle" font-size="18" fill="#536a70">Not equivalent to suppression of IL-17A itself</text>
+<g stroke="#287873" stroke-width="3" fill="none" marker-end="url(#arrow)">
+<path d="M320 221V246"/><path d="M320 334V359"/><path d="M320 447V472"/>
+<path d="M320 560V626" stroke-dasharray="6 7"/>
+<path d="M320 715V747"/>
+</g>
+<g font-size="18" fill="#536a70">
+<text x="611" y="280">Fig. 2: receptor expression</text>
+<text x="611" y="305">and functional experiments</text>
+<text x="611" y="393">Fig. 5: signaling and</text>
+<text x="611" y="418">nuclear translocation</text>
+<text x="611" y="506">Fig. 6: promoter binding</text>
+<text x="611" y="531">and activity</text>
+<text x="611" y="658">Fig. 4: add-back, removal</text>
+<text x="611" y="683">and knockdown experiments</text>
+</g>
+<rect x="602" y="551" width="346" height="76" rx="10" fill="#fff3dd"/>
+<text x="617" y="573" font-size="16" fill="#805e2a">Dashed link: functional evidence;</text>
+<text x="617" y="595" font-size="16" fill="#805e2a">receptor route and intracellular</text>
+<text x="617" y="617" font-size="16" fill="#805e2a">contributions remain to be resolved.</text>
+<text x="48" y="881" font-size="17" fill="#536a70">Arrows indicate regulation, not direct molecular contact.</text>
+<text x="48" y="906" font-size="17" fill="#536a70">This schematic does not show every Th17 pathway or every IL-24 function.</text>
+</g></svg>
