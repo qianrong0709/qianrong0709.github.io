@@ -84,7 +84,7 @@ author_profile: true
     <h2>博客</h2>
     <a href="{{ '/zh/blog/' | relative_url }}" class="section-more">进入博客 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
   </div>
-  <p>在这里整理 AI 药物发现相关的论文解读与领域随笔，记录方法背后的思路，以及值得继续探索的问题。</p>
+  {% include latest-blog.html description="AI 药物发现相关的论文解读与领域随笔。" %}
 </section>
 
 <section class="home-section">

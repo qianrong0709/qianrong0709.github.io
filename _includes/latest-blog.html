@@ -1,0 +1,10 @@
+{% assign latest_blog_lang = page.lang | default: 'en' %}
+{% assign latest_blog_posts = site.posts | where: 'lang', latest_blog_lang | sort: 'date' | reverse %}
+{% for post in latest_blog_posts limit: 1 %}
+  <article class="home-blog-preview">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+  </article>
+{% else %}
+  <p>{{ include.description }}</p>
+{% endfor %}

@@ -185,6 +185,23 @@ html[data-font-style="soft"] body {
   color: var(--global-link-color) !important;
 }
 
+.home-blog-preview {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.35rem 1.4rem;
+
+  time { color: var(--global-text-color-light); font-size: 0.8em; white-space: nowrap; }
+  h3 { margin: 0; font-size: 1em; line-height: 1.6; }
+  a { text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+  a:focus-visible { outline: 2px solid var(--global-link-color); outline-offset: 4px; }
+}
+
+@media (max-width: 600px) {
+  .home-blog-preview { grid-template-columns: 1fr; }
+}
+
 .research-tags {
   display: flex;
   flex-wrap: wrap;

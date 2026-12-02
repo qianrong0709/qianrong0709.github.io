@@ -87,7 +87,7 @@ redirect_from:
     <h2>Blog</h2>
     <a href="{{ '/blog/' | relative_url }}" class="section-more">Explore <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
   </div>
-  <p>Paper walkthroughs and reflections on AI for Drug Discovery: notes on methods, the ideas behind them, and questions worth exploring.</p>
+  {% include latest-blog.html description="Paper walkthroughs and reflections on AI for Drug Discovery." %}
 </section>
 
 <section class="home-section">
