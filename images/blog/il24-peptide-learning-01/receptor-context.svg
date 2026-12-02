@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1140" viewBox="0 0 560 1140" role="img" aria-labelledby="title desc">
+<title id="title">IL-24 的两种受体组合</title><desc id="desc">I 型为 IL-20RA 与 IL-20RB，II 型为 IL-22RA1 与 IL-20RB。Th17 论文检测到 I 型亚基，但未通过受体阻断或敲除证明必需性。6DF3 描述 II 型复合物。图形仅表示组成与配对，不是真实分子几何结构。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#287873"/></marker></defs>
+<rect width="560" height="1140" rx="20" fill="#f3f7f6"/>
+<g font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Arial, sans-serif">
+<text x="28" y="49" font-size="27" fill="#18363c" font-weight="700" text-anchor="start">IL-24 的两种受体组合</text>
+<text x="28" y="84" font-size="20" fill="#536a70" font-weight="400" text-anchor="start">表达线索与结构证据，回答不同的问题。</text>
+<rect x="24" y="125" width="512" height="375" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<text x="46" y="166" font-size="25" fill="#23766c" font-weight="650" text-anchor="start">I 型受体组合</text>
+<rect x="200" y="191" width="160" height="54" rx="27" fill="#ddefe8" stroke="#287873" stroke-width="1.5"/>
+<text x="280" y="227" font-size="26" fill="#18363c" font-weight="650" text-anchor="middle">IL-24</text>
+<path d="M235 245L148 292 M325 245L412 292" fill="none" stroke="#7c9d98" stroke-width="3"/>
+<rect x="48" y="292" width="200" height="66" rx="14" fill="#e5edf6" stroke="#c9dcda" stroke-width="1.5"/>
+<rect x="312" y="292" width="200" height="66" rx="14" fill="#fff3dd" stroke="#c9dcda" stroke-width="1.5"/>
+<text x="148" y="334" font-size="25" fill="#18363c" font-weight="650" text-anchor="middle">IL-20RA</text>
+<text x="412" y="334" font-size="25" fill="#18363c" font-weight="650" text-anchor="middle">IL-20RB</text>
+<text x="46" y="403" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Th17 研究检测到这两条受体链。</text>
+<text x="46" y="434" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">未通过受体阻断或敲除，</text>
+<text x="46" y="465" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">证明这一抑制作用必须依赖它们。</text>
+<rect x="24" y="530" width="512" height="375" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<text x="46" y="571" font-size="25" fill="#23766c" font-weight="650" text-anchor="start">II 型受体组合</text>
+<rect x="200" y="596" width="160" height="54" rx="27" fill="#ddefe8" stroke="#287873" stroke-width="1.5"/>
+<text x="280" y="632" font-size="26" fill="#18363c" font-weight="650" text-anchor="middle">IL-24</text>
+<path d="M235 650L148 697 M325 650L412 697" fill="none" stroke="#7c9d98" stroke-width="3"/>
+<rect x="48" y="697" width="200" height="66" rx="14" fill="#e5edf6" stroke="#c9dcda" stroke-width="1.5"/>
+<rect x="312" y="697" width="200" height="66" rx="14" fill="#fff3dd" stroke="#c9dcda" stroke-width="1.5"/>
+<text x="148" y="739" font-size="25" fill="#18363c" font-weight="650" text-anchor="middle">IL-22RA1</text>
+<text x="412" y="739" font-size="25" fill="#18363c" font-weight="650" text-anchor="middle">IL-20RB</text>
+<text x="46" y="808" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">6DF3 的结构对象是这一组合。</text>
+<text x="46" y="839" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">它不是 I 型结构，也不能直接当作</text>
+<text x="46" y="870" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">已确定的 Th17 短肽设计靶点。</text>
+<rect x="24" y="938" width="512" height="140" rx="14" fill="#e5efeb" stroke="#e5efeb" stroke-width="1.5"/>
+<text x="46" y="973" font-size="23" fill="#18363c" font-weight="650" text-anchor="start">两种组合都包含 IL-20RB。</text>
+<text x="46" y="1010" font-size="20" fill="#536a70" font-weight="400" text-anchor="start">图形只表示组成与配对，不展示真实结构、</text>
+<text x="46" y="1039" font-size="20" fill="#536a70" font-weight="400" text-anchor="start">结合亲和力或已经验证的活性短肽。</text>
+<text x="28" y="1114" font-size="18" fill="#536a70" font-weight="400" text-anchor="start">依据：Zhong 2022；Chong 2020；Lubkowski 2018。</text>
+</g></svg>

@@ -104,6 +104,13 @@
   p, li { line-height: 1.9; }
   pre { overflow-x: auto; overflow-wrap: normal; }
   img { height: auto; max-width: 100%; }
+  .blog-figure {
+    display: block;
+    margin: 2rem 0;
+    > a { display: block; width: fit-content; max-width: 100%; margin: 0 auto; cursor: zoom-in; }
+    img { display: block; max-height: none; border: 1px solid var(--global-border-color); border-radius: 4px; }
+    figcaption { margin-top: 0.7rem; color: var(--global-text-color-light); font-size: 0.8em; line-height: 1.7; font-style: normal; }
+  }
   table { display: block; max-width: 100%; overflow-x: auto; }
   blockquote { border-left: 3px solid var(--global-link-color); color: var(--global-text-color-light); }
 }

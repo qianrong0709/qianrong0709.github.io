@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1440" viewBox="0 0 560 1440" role="img" aria-labelledby="title desc">
+<title id="title">短肽设计：还需要哪些证据？</title><desc id="desc">按受体介导路线探索 IL-24 样短肽时的概念关口：稳定且可测试的片段、可信受体结合、所需受体激活、目标 Th17 的 IL-17F 与 GM-CSF 效应，以及合适疾病模型中的获益。结合不等于激活。图中不是两篇主文已经验证的短肽结果。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#287873"/></marker></defs>
+<rect width="560" height="1440" rx="20" fill="#f3f7f6"/>
+<g font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Arial, sans-serif">
+<text x="28" y="49" font-size="28" fill="#18363c" font-weight="700" text-anchor="start">短肽设计：还需要哪些证据？</text>
+<text x="28" y="84" font-size="20" fill="#536a70" font-weight="400" text-anchor="start">以受体介导的 IL-24 模拟为设想</text>
+<rect x="24" y="127" width="512" height="169" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<circle cx="56" cy="166" r="19" fill="#287873"/>
+<text x="56" y="173" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">1</text>
+<text x="88" y="174" font-size="26" fill="#18363c" font-weight="650" text-anchor="start">稳定、可测试的片段</text>
+<text x="46" y="221" font-size="23" fill="#536a70" font-weight="400" text-anchor="start">检查稳定性及所需构象。</text>
+<text x="46" y="255" font-size="23" fill="#536a70" font-weight="400" text-anchor="start">序列变短，不等于分子可以工作。</text>
+<path d="M280 302V328" fill="none" stroke="#287873" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="24" y="338" width="512" height="169" rx="14" fill="#fff3dd" stroke="#e1c99b" stroke-width="1.5"/>
+<circle cx="56" cy="377" r="19" fill="#287873"/>
+<text x="56" y="384" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">2</text>
+<text x="88" y="385" font-size="26" fill="#18363c" font-weight="650" text-anchor="start">可信的受体结合</text>
+<text x="46" y="432" font-size="23" fill="#536a70" font-weight="400" text-anchor="start">建立它与哪种受体接触的证据。</text>
+<text x="46" y="466" font-size="23" fill="#805e2a" font-weight="650" text-anchor="start">能够结合，不等于能够激活。</text>
+<path d="M280 513V539" fill="none" stroke="#287873" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="24" y="549" width="512" height="169" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<circle cx="56" cy="588" r="19" fill="#287873"/>
+<text x="56" y="595" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">3</text>
+<text x="88" y="596" font-size="26" fill="#18363c" font-weight="650" text-anchor="start">产生所需的受体响应</text>
+<text x="46" y="643" font-size="23" fill="#536a70" font-weight="400" text-anchor="start">能否启动预期信号？</text>
+<text x="46" y="677" font-size="23" fill="#536a70" font-weight="400" text-anchor="start">检验相关受体的功能必需性。</text>
+<path d="M280 724V750" fill="none" stroke="#287873" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="24" y="760" width="512" height="169" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<circle cx="56" cy="799" r="19" fill="#287873"/>
+<text x="56" y="806" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">4</text>
+<text x="88" y="807" font-size="26" fill="#18363c" font-weight="650" text-anchor="start">重现目标 Th17 效应</text>
+<text x="46" y="854" font-size="23" fill="#536a70" font-weight="400" text-anchor="start">例如降低 IL-17F、GM-CSF。</text>
+<text x="46" y="888" font-size="23" fill="#536a70" font-weight="400" text-anchor="start">排除细胞死亡或一般功能受损。</text>
+<path d="M280 935V961" fill="none" stroke="#287873" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="24" y="971" width="512" height="169" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<circle cx="56" cy="1010" r="19" fill="#287873"/>
+<text x="56" y="1017" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">5</text>
+<text x="88" y="1018" font-size="26" fill="#18363c" font-weight="650" text-anchor="start">疾病模型中的实际获益</text>
+<text x="46" y="1065" font-size="23" fill="#536a70" font-weight="400" text-anchor="start">在合适模型中，是否改善病情？</text>
+<text x="46" y="1099" font-size="23" fill="#536a70" font-weight="400" text-anchor="start">不能从细胞读数直接推断。</text>
+<rect x="24" y="1224" width="512" height="150" rx="14" fill="#e5efeb" stroke="#e5efeb" stroke-width="1.5"/>
+<text x="46" y="1262" font-size="23" fill="#18363c" font-weight="650" text-anchor="start">每一级都需要独立证据。</text>
+<text x="46" y="1296" font-size="23" fill="#18363c" font-weight="400" text-anchor="start">上一层成立，不会自动证明下一层。</text>
+<text x="46" y="1330" font-size="23" fill="#18363c" font-weight="400" text-anchor="start">这是待检验的问题，不是已验证的设计。</text>
+<text x="28" y="1410" font-size="19" fill="#536a70" font-weight="400" text-anchor="start">今天的两篇主文，均未验证 IL-24 样短肽。</text>
+</g></svg>

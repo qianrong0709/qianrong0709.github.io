@@ -18,15 +18,9 @@ related: false
 analytics: false
 ---
 
-我想学习多肽设计，是因为有一个很具体的想法：**能不能设计一条比较短的肽，让它完成 IL-24 的某些工作？**
+我想尝试设计一条短肽，保留 IL-24 的部分功能。今天读的两篇论文分别介绍 IL-24 的生物学作用，以及它如何调节 Th17 细胞。
 
-但在问“应该生成什么序列”之前，我发现自己需要先弄懂：IL-24 到底是什么，它在细胞里做什么，以及“功能一样”应该怎样判断。
-
-今天读的两篇文章正好互相衔接。一篇给出 IL-24 的整体图景，另一篇深入研究它如何限制一类免疫细胞的炎症反应。读完后，我把最初的想法改写成了一个更清楚的问题：
-
-> 能否找到一个比 IL-24 更小的分子，在指定的细胞和条件下，保留它调节 Th17 细胞的某项作用，例如降低 IL-17F 和 GM-CSF？如果可以，这个分子是否通过相同的受体和机制发挥作用？
-
-这是一个值得研究的设想。**两篇论文提供了功能依据，但都没有证明一条短肽已经能做到这件事。**
+目前关注的目标是：**降低 Th17 细胞的 IL-17F 和 GM-CSF，同时保留细胞活性。** 论文证明了重组 IL-24 在特定体系中的作用，但还没有证明短肽能够重现这一效果。
 
 ## 1. 今天读的两篇论文，各自回答什么问题？
 
@@ -34,10 +28,6 @@ analytics: false
 | --- | --- | --- |
 | Zhong、Zhang 和 Chong，2022，*Interleukin-24 Immunobiology and Its Roles in Inflammatory Diseases* | 综述：IL-24 对不同细胞、不同炎症疾病有什么作用？ | 建立整体认识，避免把 IL-24 简化成单一的“抗炎分子”。 |
 | Chong 等，2020，*The Cytokine IL-17A Limits Th17 Pathogenicity via a Negative Feedback Loop Driven by Autocrine Induction of IL-24* | 原始研究：IL-17A 能否通过诱导 IL-24，反过来限制 Th17 的致病反应？ | 看作者怎样一步步建立因果证据，为我们选择一个具体功能终点。 |
-
-第一篇综述已经引用了第二篇研究。因此，这不是两次独立实验共同验证了同一结论，而是**一张领域地图，加上地图中的一条具体证据链**。[R，§2.1、§3.5；P]
-
-本文用 **R** 表示综述、**P** 表示原始研究；引用中的页码是论文印刷页码。P 的 PDF 首页为图文摘要，所以印刷第 384 页对应 PDF 第 2 页。文末附有原文链接。
 
 ## 2. 先补几个必要的概念
 
@@ -58,7 +48,7 @@ analytics: false
 
 ### 3.1 它是有一定大小和结构的信号蛋白
 
-IL-24 又称 MDA-7，属于 IL-10 家族。综述介绍，人 IL-24 前体有 206 个氨基酸残基，切除 51 个残基的信号肽后，成熟形式为 155 个残基。信号肽主要帮助蛋白进入分泌途径；它不是“留下来负责全部功能的短肽”。[R，p.1]
+IL-24 又称 MDA-7，属于 IL-10 家族。综述介绍，人 IL-24 前体有 206 个氨基酸残基，切除 51 个残基的信号肽后，成熟形式为 155 个残基。信号肽主要帮助蛋白进入分泌途径；它不是“留下来负责全部功能的短肽”。[Zhong 等，2022，p.1]
 
 可以把蛋白的氨基酸序列想成一条会折叠的链。折叠以后，序列上相隔很远的部分可能在空间中靠在一起，共同形成工作表面。因此，**把蛋白剪短，既改变长度，也可能改变形状和接触方式**。
 
@@ -69,13 +59,14 @@ IL-24 又称 MDA-7，属于 IL-10 家族。综述介绍，人 IL-24 前体有 20
 - **IL-20RA + IL-20RB**，也称 I 型 IL-20 受体复合物。
 - **IL-22RA1 + IL-20RB**，也称 II 型 IL-20 受体复合物。
 
-读不同论文时，还会遇到 IL-20R1、IL-20R2、IL-22R1，它们分别对应这里的 IL-20RA、IL-20RB、IL-22RA1。两种组合都包含 IL-20RB。[R，pp.1–2、Fig.1]
+读不同论文时，还会遇到 IL-20R1、IL-20R2、IL-22R1，它们分别对应这里的 IL-20RA、IL-20RB、IL-22RA1。两种组合都包含 IL-20RB。[Zhong 等，2022，pp.1–2、Fig.1]
 
-![综述原图1：IL-24 的两种受体复合物及细胞内信号示意]({{ '/images/blog/il24-peptide-learning-01/il24-original-figure1.png' | relative_url }})
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/il24-original-figure1.png' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：综述原图1：IL-24 的两种受体复合物及细胞内信号示意"><img src="{{ '/images/blog/il24-peptide-learning-01/il24-original-figure1.png' | relative_url }}" alt="综述原图1：IL-24 的两种受体复合物及细胞内信号示意" width="1015" height="521" loading="lazy" /></a>
+  <figcaption>图 1：Zhong 等，2022，Fig.1，CC BY 4.0。IL-24 的两种受体组合及下游信号；原图裁去周围正文。</figcaption>
+</figure>
 
-*图 1｜取自 Zhong 等，2022，Fig.1，PDF 第 2 页，仅裁去周围正文。原图为机制示意，不是真实分子结构；原文为 CC BY 4.0。两种受体组合都能把胞外信号传入细胞，经 JAK–STAT 等过程影响基因表达。*
-
-图里的受体像由两个部件组成的接收装置。IL-24 与它们形成合适的复合物后，细胞内信号才能继续传递。这个比喻提示一个设计难点：**短肽能够碰到一个部件，不代表它能使整套装置产生预期响应。** 后一句是设计上的推论，需要功能实验验证。
+IL-24 需要与受体形成能传递信号的复合物。对短肽设计来说，**能结合一条受体链，并不等于能激活整个受体系统。**
 
 ### 3.3 同一个 IL-24，在不同地方可能产生不同结果
 
@@ -90,19 +81,13 @@ IL-24 又称 MDA-7，属于 IL-10 家族。综述介绍，人 IL-24 前体有 20
 | 肝损伤与纤维化 | 有小鼠研究支持保护作用。 | 不能直接外推为人体治疗效果，也不能推广到所有器官的纤维化。 |
 | 系统性红斑狼疮 | 人体血清 IL-24 的关联结果不一致。 | 目前这篇综述不能给出统一结论。 |
 
-*来源：R，§3.1–3.8，pp.5–7。表格压缩了原文讨论，不代表最新临床结论。*
+*来源：Zhong 等，2022，§3.1–3.8，pp.5–7。*
 
-在细胞层面，综述还讨论了 B 细胞的增殖与分化、特定妊娠环境中的 NK 细胞调节、巨噬细胞状态等。它们说明 IL-24 的影响范围很广，但不能合并成“全面提高免疫力”。例如，IL-24 与 IL-4 协同促进某种 M2 巨噬细胞程序，不等于对疾病一定有益：综述引用的肺纤维化研究恰恰发现，缺失 IL-24 能保护小鼠。[R，§2.2–2.4；[S4 原始研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC8027679/)]
-
-**这对我们的启发是：值得追求的是保留所需作用，而不是不加区分地复制 IL-24 的全部作用。**
+在细胞层面，综述还讨论了 B 细胞的增殖与分化、特定妊娠环境中的 NK 细胞调节、巨噬细胞状态等。它们说明 IL-24 的影响范围很广，但不能合并成“全面提高免疫力”。例如，IL-24 与 IL-4 协同促进某种 M2 巨噬细胞程序，不等于对疾病一定有益：综述引用的肺纤维化研究恰恰发现，缺失 IL-24 能保护小鼠。[Zhong 等，2022，§2.2–2.4；[S4 原始研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC8027679/)]
 
 ## 4. 第二篇论文：为什么去掉一个“促炎分子”，疾病却没有明显减轻？
 
-第二篇研究从一个看起来反常的现象开始。
-
-Th17 细胞会产生 IL-17A，而 IL-17A 在很多情境中能促进炎症。直觉上，去掉 IL-17A，Th17 造成的疾病应该减轻。但作者在特定小鼠葡萄膜炎模型中发现：**缺少 IL-17A 的 Th17 细胞仍然能够造成疾病，同时产生了更多 IL-17F 和 GM-CSF。**[P，Figs.1–2，pp.385–388]
-
-这里的直觉问题是：我们是不是只盯住了一个输出，却忽略了细胞会调整其他输出？
+Th17 细胞会产生 IL-17A，而 IL-17A 在很多情境中能促进炎症。直觉上，去掉 IL-17A，Th17 造成的疾病应该减轻。但作者在特定小鼠葡萄膜炎模型中发现：**缺少 IL-17A 的 Th17 细胞仍然能够造成疾病，同时产生了更多 IL-17F 和 GM-CSF。**[Chong 等，2020，Figs.1–2，pp.385–388]
 
 作者提出并逐步验证了另一层关系：IL-17A 除了作用于其他组织，也可以反过来作用于 Th17 自身，诱导 IL-24，限制其中一部分炎症程序。失去 IL-17A，可能同时失去这条调节通路。
 
@@ -110,79 +95,97 @@ Th17 细胞会产生 IL-17A，而 IL-17A 在很多情境中能促进炎症。直
 
 ## 5. 按实验问题读懂 Figures 1–7
 
-初读论文时，不必一下记住所有抗体和基因。可以先问：每幅图排除了什么解释，又为下一步提供了什么线索？
-
 ### 第一步：先确认现象确实存在（Fig.1）
 
 作者比较有、无 IL-17A 的小鼠及其 Th17 细胞。除了观察自发性眼部炎症，还把培养后的细胞转移到受体小鼠中，比较它们的致病能力。
 
-结果是：缺少 IL-17A 并没有明显消除这套模型中的疾病，而 IL-17F 和 GM-CSF 等输出升高。它说明“没有 IL-17A”与“没有致病能力”不是同一件事。[P，Fig.1，p.386]
+结果是：缺少 IL-17A 并没有明显消除这套模型中的疾病，而 IL-17F 和 GM-CSF 等输出升高。它说明“没有 IL-17A”与“没有致病能力”不是同一件事。[Chong 等，2020，Fig.1，p.386]
+
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/immunity-figure1.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：IL-17A 缺失小鼠的眼部炎症和 Th17 细胞因子"><img src="{{ '/images/blog/il24-peptide-learning-01/immunity-figure1.webp' | relative_url }}" alt="IL-17A 缺失小鼠的眼部炎症和 Th17 细胞因子" width="1620" height="1920" loading="lazy" /></a>
+  <figcaption>图 2：Chong 等，2020，Fig.1A–D。先看 A、B 的疾病评分：这些比较中未检测到缺失 IL-17A 显著减轻病情；再看 C、D 的细胞因子变化。每项差异是否显著，应按各面板的标记判断。</figcaption>
+</figure>
 
 ### 第二步：调节能不能发生在 T 细胞自身？（Fig.2）
 
 作者进一步研究分离的初始 T 细胞，让它们向 Th17 状态分化。即使没有其他细胞参与培养，也能看到类似变化。
 
-研究同时检测到 IL-17A 的受体链 IL-17RA、IL-17RC。受体阻断实验，尤其是针对 IL-17RA 的结果，以及向缺少 IL-17A 的培养体系补回 IL-17A 的实验，共同支持 IL-17A 能反馈到 Th17 细胞的解释。[P，Fig.2，pp.387–388]
+研究同时检测到 IL-17A 的受体链 IL-17RA、IL-17RC。受体阻断实验，尤其是针对 IL-17RA 的结果，以及向缺少 IL-17A 的培养体系补回 IL-17A 的实验，共同支持 IL-17A 能反馈到 Th17 细胞的解释。[Chong 等，2020，Fig.2，pp.387–388]
 
 注意：**这里测的是 IL-17A 的受体，不是 IL-24 的受体。** 两套受体的名字很像，却不能互换。
 
 ### 第三步：找出中间的调节分子 IL-24（Fig.3）
 
-作者用 RNA 测序比较两组 Th17 的基因表达，选择 IL-24 继续验证。正常 Th17 可以产生 IL-24；缺少或阻断 IL-17A 后，IL-24 的表达降低。这种关联也在进入眼组织的 T 细胞中得到支持。[P，Fig.3，p.389]
+作者用 RNA 测序比较两组 Th17 的基因表达，选择 IL-24 继续验证。正常 Th17 可以产生 IL-24；缺少或阻断 IL-17A 后，IL-24 的表达降低。这种关联也在进入眼组织的 T 细胞中得到支持。[Chong 等，2020，Fig.3，p.389]
 
 但到这一步，IL-24 还只是一个很有希望的候选。一起变化不代表它负责调节，所以作者继续做“去掉”和“加回”的实验。
 
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/immunity-figure3.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：RNA 测序与 IL-24 表达验证"><img src="{{ '/images/blog/il24-peptide-learning-01/immunity-figure3.webp' | relative_url }}" alt="RNA 测序与 IL-24 表达验证" width="1260" height="1675" loading="lazy" /></a>
+  <figcaption>图 3：Chong 等，2020，Fig.3A–E。A 从基因表达差异中找到 IL-24；B–D 用 RNA、蛋白检测和受体阻断继续验证；E 检查眼组织中的 T 细胞。这一步确定 IL-24 是候选调节分子，功能作用由后续实验检验。</figcaption>
+</figure>
+
 ### 第四步：IL-24 是否真的影响功能？（Fig.4）
 
-这一组实验与我们的设想最接近。
+作者向缺少 IL-17A 的 Th17 培养体系加入重组 IL-24，看到 IL-17F 和 GM-CSF 的升高得到抑制。反过来，中和 IL-24、敲除它，或用 siRNA 降低它的表达，又能使这些输出升高。[Chong 等，2020，Fig.4A–C、F，pp.388–391]
 
-作者向缺少 IL-17A 的 Th17 培养体系加入重组 IL-24，看到 IL-17F 和 GM-CSF 的升高得到抑制。反过来，中和 IL-24、敲除它，或用 siRNA 降低它的表达，又能使这些输出升高。[P，Fig.4A–C、F，pp.388–391]
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/immunity-figure4a.png' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：原始研究图4A：补充重组 IL-24 后，IL-17F 和 GM-CSF 阳性细胞比例下降"><img src="{{ '/images/blog/il24-peptide-learning-01/immunity-figure4a.png' | relative_url }}" alt="原始研究图4A：补充重组 IL-24 后，IL-17F 和 GM-CSF 阳性细胞比例下降" width="367" height="294" loading="lazy" /></a>
+  <figcaption>图 4：Chong 等，2020，Fig.4A 右侧。依次为野生型、IL-17A 缺失、缺失后补充 IL-24。纵轴为细胞因子阳性细胞比例；补充 IL-24 后，两项读数下降。误差线为 SEM。</figcaption>
+</figure>
 
-![原始研究图4A：补充重组 IL-24 后，IL-17F 和 GM-CSF 阳性细胞比例下降]({{ '/images/blog/il24-peptide-learning-01/immunity-figure4a.png' | relative_url }})
+接下来，作者把问题带到动物体内。降低转移细胞中的 IL-24，疾病更严重；给接受 IL-17A 缺失 Th17 细胞的受体小鼠补充重组 IL-24，则降低了疾病评分。[Chong 等，2020，Fig.4G–H]
 
-*图 2｜Chong 等，2020，Fig.4A 右侧汇总图，印刷 p.390／PDF 第 8 页，原图面板裁剪。横轴依次比较正常组、IL-17A 缺失组、缺失后补充 IL-24 组；纵轴是相应细胞因子阳性细胞的比例，不是肿瘤抑制率，也不是疾病治愈率。原图使用 mean ± SEM；该组图的体外结果来自至少 3 次独立实验，统计细节见原图图注。*
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/immunity-figure4gh.png' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：原始研究图4G和4H：降低细胞内 IL-24 表达与补充重组蛋白的动物实验"><img src="{{ '/images/blog/il24-peptide-learning-01/immunity-figure4gh.png' | relative_url }}" alt="原始研究图4G和4H：降低细胞内 IL-24 表达与补充重组蛋白的动物实验" width="374" height="566" loading="lazy" /></a>
+  <figcaption>图 5：Chong 等，2020，Fig.4G–H。G：降低转移细胞中的 IL-24，病情加重；H：补充重组 IL-24，疾病评分下降。两图为独立实验，每组至少 7 只小鼠，误差线为 SEM。</figcaption>
+</figure>
 
-接下来，作者把问题带到动物体内。降低转移细胞中的 IL-24，疾病更严重；给接受 IL-17A 缺失 Th17 细胞的受体小鼠补充重组 IL-24，则降低了疾病评分。[P，Fig.4G–H]
-
-![原始研究图4G和4H：降低细胞内 IL-24 表达与补充重组蛋白的动物实验]({{ '/images/blog/il24-peptide-learning-01/immunity-figure4gh.png' | relative_url }})
-
-*图 3｜Chong 等，2020，Fig.4G–H，印刷 p.390／PDF 第 8 页。G 与 H 是不同实验，横轴的观察时间也不同，不应把两张图拼成同一条时间线。动物结果合并自 2 次实验，每组至少 7 只小鼠；误差线为 SEM，原图使用双因素 ANOVA 并进行 Dunnett 多组比较校正。H 中疾病评分下降表示该模型中的改善，不能解释成治愈。*
-
-**这里加的是重组 IL-24 蛋白，不是作者设计出来的短肽。** 方法中也出现 IRBP、MOG 等抗原肽，它们用于建立相关模型或刺激细胞，并不是 IL-24 的短肽替代物。[P，STAR Methods，e1–e4]
+**这里加的是重组 IL-24 蛋白，不是作者设计出来的短肽。** 方法中也出现 IRBP、MOG 等抗原肽，它们用于建立相关模型或刺激细胞，并不是 IL-24 的短肽替代物。[Chong 等，2020，STAR Methods，e1–e4]
 
 这组“减少它会怎样、加回它又怎样”的互补实验，比单纯发现表达相关更有说服力。但它仍然不能回答哪一段 IL-24 序列足以保留功能。
 
 ### 第五步：IL-17A 怎样启动 IL-24？（Figs.5–6）
 
-Fig.5 显示 IL-17A 刺激可激活 NF-κB 信号，并使 p65 进入细胞核。Fig.6 再往前走：作者检测 p65 与 Il24 启动子区域的结合，并使用报告基因及结合位点突变，检验这些位点是否参与启动基因表达。[P，Figs.5–6，pp.391–393]
+Fig.5 显示 IL-17A 刺激可激活 NF-κB 信号，并使 p65 进入细胞核。Fig.6 再往前走：作者检测 p65 与 Il24 启动子区域的结合，并使用报告基因及结合位点突变，检验这些位点是否参与启动基因表达。[Chong 等，2020，Figs.5–6，pp.391–393]
 
 “启动子”可以理解为基因表达的控制区域，“报告基因”则像一个帮助观察控制区域是否工作的读数装置。这两幅图把“IL-17A 和 IL-24 一起变化”推进到“存在一条可检验的调控路径”。
 
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/immunity-figure5.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：IL-17A 诱导 NF-κB 活化和 p65 核转位"><img src="{{ '/images/blog/il24-peptide-learning-01/immunity-figure5.webp' | relative_url }}" alt="IL-17A 诱导 NF-κB 活化和 p65 核转位" width="1615" height="2205" loading="lazy" /></a>
+  <figcaption>图 6：Chong 等，2020，Fig.5A–D。A 比较不同信号通路抑制后的 IL-24 输出；B–D 检测 p65 活化及其进入细胞核。这里研究的是 IL-17A 如何启动信号。</figcaption>
+</figure>
+
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/immunity-figure6.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：p65 与 Il24 启动子的结合及报告基因实验"><img src="{{ '/images/blog/il24-peptide-learning-01/immunity-figure6.webp' | relative_url }}" alt="p65 与 Il24 启动子的结合及报告基因实验" width="1555" height="1615" loading="lazy" /></a>
+  <figcaption>图 7：Chong 等，2020，Fig.6A–D。A 标出预测结合位点，B 检测 p65 与启动子区域的结合，C、D 比较启动子报告活性。Nfkb1、Nfkb2 在此是两个位点的标签；改变位点会影响报告活性。</figcaption>
+</figure>
+
 ### 第六步：在人来源的细胞里也能看到吗？（Fig.7）
 
-作者从健康供者获得初始 CD4 T 细胞，在体外诱导 Th17。阻断 IL-17A 后，IL-24 减少，IL-17F 和 GM-CSF 增多；补入重组 IL-24 后，后两者的升高得到抑制。[P，Fig.7，pp.391、394]
+作者从健康供者获得初始 CD4 T 细胞，在体外诱导 Th17。阻断 IL-17A 后，IL-24 减少，IL-17F 和 GM-CSF 增多；补入重组 IL-24 后，后两者的升高得到抑制。[Chong 等，2020，Fig.7，pp.391、394]
 
-![原始研究图7：健康供者来源细胞中的 IL-17A–IL-24 调节现象]({{ '/images/blog/il24-peptide-learning-01/immunity-figure7.png' | relative_url }})
-
-*图 4｜Chong 等，2020，Fig.7A–F，印刷 p.394／PDF 第 12 页，裁去旁边正文。先看 C、D：阻断 IL-17A 后，下游炎症输出升高、IL-24 降低；再看 E：补入 IL-24 后输出降低；最后看 F：本实验未见 IL-17A 本身被明显抑制。方法记录总共 14 名健康供者，各面板 n 不同，不能把每个实验都说成 n=14。图注列出 A/C 为 n=4，B/E 为 n=5，F 为 n=6，D 的蛋白和 RNA 测定分别为 n=6、8；统计为配对 t 检验或单因素 ANOVA，F 为不显著。*
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/immunity-figure7.png' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：原始研究图7：健康供者来源细胞中的 IL-17A–IL-24 调节现象"><img src="{{ '/images/blog/il24-peptide-learning-01/immunity-figure7.png' | relative_url }}" alt="原始研究图7：健康供者来源细胞中的 IL-17A–IL-24 调节现象" width="836" height="1200" loading="lazy" /></a>
+  <figcaption>图 8：Chong 等，2020，Fig.7A–F。C、D：阻断 IL-17A 后，炎症输出升高、IL-24 减少；E：补充 IL-24 后输出下降；F：IL-17A 本身未显著下降。各实验样本数不同：A/C 为 4，B/E 为 5，F 为 6，D 的蛋白和 RNA 测定分别为 6、8。</figcaption>
+</figure>
 
 人源细胞结果增强了这条机制与人的关联。**但健康供者细胞的体外实验，仍然不是患者治疗试验。**
 
 ## 6. 把证据连成一张图，同时保留尚未解决的问题
 
-![IL-17A、IL-24 与 Th17 输出之间的调节关系，包含证据边界]({{ '/images/blog/il24-peptide-learning-01/th17-loop.svg' | relative_url }})
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/th17-loop.svg' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：IL-17A、IL-24 与 Th17 输出之间的调节关系，包含证据边界"><img src="{{ '/images/blog/il24-peptide-learning-01/th17-loop.svg' | relative_url }}" alt="IL-17A、IL-24 与 Th17 输出之间的调节关系，包含证据边界" width="1000" height="910" loading="lazy" /></a>
+  <figcaption>图 9：根据原始研究 Figs.2–6 绘制。箭头表示调控方向；IL-24 到 SOCS 的虚线表示功能联系，中间机制仍需进一步明确。</figcaption>
+</figure>
 
-*图 5｜依据原始研究 Figs.2–6 绘制的阅读示意。箭头表示调控方向，不代表每一步都已经解析为直接分子接触。IL-24 到 SOCS 的连接用虚线表示功能证据及仍需细化的中间机制。*
+**第一，主要被压低的是 IL-17F 和 GM-CSF，不能顺手改写成“IL-24 抑制 IL-17A”。** 论文中，IL-17A 是这条回路的上游诱导信号；人源细胞 Fig.7F 未见补充 IL-24 显著降低 IL-17A。体内还会有更多间接因素，不能把体外结论无限推广。[Chong 等，2020，pp.391、394]
 
-这张图有三个很容易画错的地方。
+**第二，SOCS1 和 SOCS3 的证据并不完全相同。** 作者的干扰实验支持它们参与调节，但 Fig.4D 中补充 IL-24 恢复的是 Socs3 表达，并未同样恢复 Socs1。因此，准确的概括是“功能抑制涉及 SOCS1/SOCS3”，而不是“每个实验都证明 IL-24 同时上调两者”。[Chong 等，2020，Fig.4D–E]
 
-**第一，主要被压低的是 IL-17F 和 GM-CSF，不能顺手改写成“IL-24 抑制 IL-17A”。** 论文中，IL-17A 是这条回路的上游诱导信号；人源细胞 Fig.7F 未见补充 IL-24 显著降低 IL-17A。体内还会有更多间接因素，不能把体外结论无限推广。[P，pp.391、394]
+**第三，胞外受体路线尚不是全部细节都已确定。** 文章讨论提到，研究中的 Th17 表达 IL-20R1、IL-20R2，未检出另一组合中的 IL-22R1。但受体表达不等于功能必需：本文尚未通过阻断或敲除 IL-20RA／IL-20RB，直接证明 IL-24 的这项抑制作用依赖它们。外加 IL-24 能产生效应，支持胞外路线的相关性；但作者仍保留回路部分发生于细胞内的可能，也没有在这项工作中穷尽旁分泌的贡献。[Chong 等，2020，Discussion，pp.391、393]
 
-**第二，SOCS1 和 SOCS3 的证据并不完全相同。** 作者的干扰实验支持它们参与调节，但 Fig.4D 中补充 IL-24 恢复的是 Socs3 表达，并未同样恢复 Socs1。因此，准确的概括是“功能抑制涉及 SOCS1/SOCS3”，而不是“每个实验都证明 IL-24 同时上调两者”。[P，Fig.4D–E]
-
-**第三，胞外受体路线尚不是全部细节都已确定。** 文章讨论提到，研究中的 Th17 表达 IL-20R1、IL-20R2，未检出另一组合中的 IL-22R1。但受体表达不等于功能必需：本文尚未通过阻断或敲除 IL-20RA／IL-20RB，直接证明 IL-24 的这项抑制作用依赖它们。外加 IL-24 能产生效应，支持胞外路线的相关性；但作者仍保留回路部分发生于细胞内的可能，也没有在这项工作中穷尽旁分泌的贡献。[P，Discussion，pp.391、393]
-
-作者还说明了缺少适用背景的 T 细胞特异性 IL-17RA 条件敲除模型、缺少进一步微生物群分析、IL-22 检测不完整等局限。我们无需因此否定整篇论文，但应避免把一个有多种支持证据的模型，当成所有细节都已定论的机制。[P，Limitations of Study，p.395]
+作者还指出：缺少适用背景的 T 细胞特异性 IL-17RA 条件敲除模型，未进一步分析微生物群，IL-22 检测也不完整。[Chong 等，2020，p.395]
 
 ## 7. 两篇合起来，对“IL-24 样短肽”到底有什么帮助？
 
@@ -200,15 +203,16 @@ Fig.5 显示 IL-17A 刺激可激活 NF-κB 信号，并使 p65 进入细胞核�
 
 这三层可以相互支持，却不能替代彼此。产生相似表型的肽，可能走的是另一条通路；结合相同受体的肽，也可能阻断信号，或者没有明显功能。
 
-因此，我现在更愿意把目标叫作 **“探索保留 IL-24 某项功能的短肽”**。在作用机制和效应范围被证明之前，不把它叫作完整的“IL-24 替代物”。
-
 ### 为什么不能直接从 IL-24 上剪一段？
 
 可以把完整蛋白想成一个有多个接触面的零件。截下一小块后，可能仍保留部分接触残基，却失去原本的形状、另一处接触面，或者使受体以不合适的方式排列。
 
-已有 IL-24 与两条受体链的三元复合物结构可供进一步阅读，例如 2018 年报道的 6DF3。但它属于 **IL-22RA1 + IL-20RB 的 II 型复合物**，而第二篇论文中研究的 Th17 受体表达线索指向 I 型组合。它能提供结构认识，不能直接当成已经选定的 Th17 设计靶点。[[S1 结构研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC6143405/)；P，Discussion]
+已有 IL-24 与两条受体链的三元复合物结构可供进一步阅读，例如 2018 年报道的 6DF3。但它属于 **IL-22RA1 + IL-20RB 的 II 型复合物**，而第二篇论文中研究的 Th17 受体表达线索指向 I 型组合。它能提供结构认识，不能直接当成已经选定的 Th17 设计靶点。[[S1 结构研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC6143405/)；Chong 等，2020，Discussion]
 
-**应先把目标细胞、目标功能和受体证据对应起来，再决定使用哪一个结构。** 这是从两篇论文出发的设计判断，不是原作者已经完成的短肽方案。
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/receptor-context.svg' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：IL-24 的 I 型与 II 型受体及其证据来源"><img src="{{ '/images/blog/il24-peptide-learning-01/receptor-context.svg' | relative_url }}" alt="IL-24 的 I 型与 II 型受体及其证据来源" width="560" height="1140" loading="lazy" /></a>
+  <figcaption>图 10：受体组成示意：两种组合共享 IL-20RB；Th17 论文检测到 I 型亚基，而 6DF3 描述 II 型复合物。图中形状不代表真实三维结构。依据 Zhong 等（2022）、Chong 等（2020）及 Lubkowski 等（2018）。</figcaption>
+</figure>
 
 ## 8. 有人研究过 IL-24 的短片段吗？有，但还不能接上这条证据链
 
@@ -225,8 +229,6 @@ Fig.5 显示 IL-17A 刺激可激活 NF-κB 信号，并使 p65 进入细胞核�
 
 ## 9. 如果继续这个想法，下一步先弄清什么？
 
-下面是读完论文后的研究设想，不是两篇文章已经给出的实验结果。
-
 **先写清功能目标。** 假如沿着第二篇论文继续，可以暂写成：“希望一个较小分子在选定的 Th17 体系中降低 IL-17F、GM-CSF，同时保留细胞的基本活性。”具体疾病用途、人或鼠的模型，以及期望的作用范围，还需要另行确定。
 
 **再确认参考体系。** 有活性的、与目标物种匹配的重组 IL-24 应能在选定条件下给出可重复的参考效应。如果参考蛋白本身都没有预期反应，候选短肽的阴性结果就难以解释。这里首先要建立功能标尺，而不是先追求最短序列。
@@ -235,24 +237,16 @@ Fig.5 显示 IL-17A 刺激可激活 NF-κB 信号，并使 p65 进入细胞核�
 
 **最后才是生成与筛选候选。** AI 可以帮助提出序列、评估可能的结构和理化性质，但计算预测不能替代功能验证。即使候选降低了细胞因子读数，也要区分真正的调节与细胞数量减少、活性受损等原因，并进一步检验机制。
 
-这个顺序让我对“不会多肽设计”没那么着急了。当前最有价值的进展，是把模糊目标拆成能判断对错的问题。
-
-## 10. 今天记住的四件事
-
-1. **IL-24 是多功能细胞因子。** 它的效应依赖细胞和组织环境，不能简单归为永远抗炎或永远促炎。
-2. **第二篇论文给出了具体的调节证据。** 在所研究的 Th17 体系中，IL-17A 能诱导 IL-24，进而限制 IL-17F、GM-CSF 等输出。
-3. **重组蛋白有效，不等于短肽有效。** 今天两篇论文没有定位能完成这一作用的最小短肽，也没有验证这样的候选。
-4. **我们的近期目标应当是定义要保留的功能。** 先决定想要免疫调节还是抗肿瘤效应，再确定受体、模型和评价标准。
-
-下一篇学习日志，我想继续追问：**如果以 Th17 调节为目标，IL-24 与 I 型受体究竟怎样接触？哪些证据能够告诉我们，缩短这个分子后还有可能保留功能？**
+<figure class="blog-figure">
+  <a href="{{ '/images/blog/il24-peptide-learning-01/peptide-evidence.svg' | relative_url }}" target="_blank" rel="noopener" aria-label="查看原尺寸图片：短肽的稳定性、受体结合、激活、细胞效应和模型结果"><img src="{{ '/images/blog/il24-peptide-learning-01/peptide-evidence.svg' | relative_url }}" alt="短肽的稳定性、受体结合、激活、细胞效应和模型结果" width="560" height="1440" loading="lazy" /></a>
+  <figcaption>图 11：沿受体介导路线探索短肽时，需要分别检验稳定性、结合、激活及功能效应。箭头表示验证次序，不表示前一步成功就能保证后一步成功。</figcaption>
+</figure>
 
 ## 原文与延伸阅读
 
-- **R｜综述。** Zhong Y, Zhang X, Chong W. *Interleukin-24 Immunobiology and Its Roles in Inflammatory Diseases*. International Journal of Molecular Sciences. 2022;23:627. [DOI：10.3390/ijms23020627](https://doi.org/10.3390/ijms23020627)。全文正文 pp.1–7，参考文献 pp.7–10。
-- **P｜原始研究。** Chong WP, et al. *The Cytokine IL-17A Limits Th17 Pathogenicity via a Negative Feedback Loop Driven by Autocrine Induction of IL-24*. Immunity. 2020;53:384–397.e5. [DOI：10.1016/j.immuni.2020.06.022](https://doi.org/10.1016/j.immuni.2020.06.022)。本文阅读范围包括主文、Figs.1–7 和 STAR Methods；涉及补充图的结果依主文转述。
+- **R｜综述。** Zhong Y, Zhang X, Chong W. *Interleukin-24 Immunobiology and Its Roles in Inflammatory Diseases*. International Journal of Molecular Sciences. 2022;23:627. [DOI：10.3390/ijms23020627](https://doi.org/10.3390/ijms23020627)。
+- **P｜原始研究。** Chong WP, et al. *The Cytokine IL-17A Limits Th17 Pathogenicity via a Negative Feedback Loop Driven by Autocrine Induction of IL-24*. Immunity. 2020;53:384–397.e5. [DOI：10.1016/j.immuni.2020.06.022](https://doi.org/10.1016/j.immuni.2020.06.022)。
 - **S1｜结构补充。** Lubkowski J, et al. *Crystal Structure of the Labile Complex of IL-24 with the Extracellular Domains of IL-22R1 and IL-20R2*. Journal of Immunology. 2018;201:2082–2093. [原始研究全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6143405/)；[结构 6DF3](https://www.rcsb.org/structure/6DF3)。
 - **S2｜M1 片段。** Ma Q, et al. *A novel human interleukin-24 peptide created by computer-guided design contributes to suppression of proliferation in esophageal squamous cell carcinoma Eca-109 cells*. Oncology Reports. 2015;33:193–200，2014 年在线发表。[原始研究，DOI：10.3892/or.2014.3589](https://www.spandidos-publications.com/10.3892/or.2014.3589)。
 - **S3｜M4 构建体。** Gupta P, et al. *BiP/GRP78 Is an Intracellular Target for MDA-7/IL-24 Induction of Cancer-Specific Apoptosis*. Cancer Research. 2006;66:8182–8191。[DOI：10.1158/0008-5472.CAN-06-0577](https://doi.org/10.1158/0008-5472.CAN-06-0577)。
 - **S4｜肺纤维化的情境差异。** Rao LZ, et al. *IL-24 deficiency protects mice against bleomycin-induced pulmonary fibrosis by repressing IL-4-induced M2 program in macrophages*. Cell Death & Differentiation. 2021;28:1270–1283。[原始研究全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8027679/)。
-
-*本文是两篇论文的学习笔记，不是全面系统综述；原文结果、补充文献和设计设想已分别标注。*

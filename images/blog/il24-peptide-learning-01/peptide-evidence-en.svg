@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1440" viewBox="0 0 560 1440" role="img" aria-labelledby="title desc">
+<title id="title">What a short peptide still needs to show</title><desc id="desc">Conceptual checkpoints for a proposed receptor-mediated IL-24 mimic: a stable testable fragment, credible receptor binding, productive receptor activation, the desired Th17 IL-17F and GM-CSF response, and benefit in an appropriate disease model. Binding does not establish activation. None of these boxes represents a peptide validated by the two main papers.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#287873"/></marker></defs>
+<rect width="560" height="1440" rx="20" fill="#f3f7f6"/>
+<g font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Arial, sans-serif">
+<text x="28" y="49" font-size="26" fill="#18363c" font-weight="700" text-anchor="start">What a short peptide still needs to show</text>
+<text x="28" y="84" font-size="20" fill="#536a70" font-weight="400" text-anchor="start">For a proposed receptor-mediated IL-24 mimic</text>
+<rect x="24" y="127" width="512" height="169" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<circle cx="56" cy="166" r="19" fill="#287873"/>
+<text x="56" y="173" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">1</text>
+<text x="88" y="174" font-size="24" fill="#18363c" font-weight="650" text-anchor="start">Stable, testable fragment</text>
+<text x="46" y="221" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Check stability and usable conformation.</text>
+<text x="46" y="255" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Shorter sequence alone is not enough.</text>
+<path d="M280 302V328" fill="none" stroke="#287873" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="24" y="338" width="512" height="169" rx="14" fill="#fff3dd" stroke="#e1c99b" stroke-width="1.5"/>
+<circle cx="56" cy="377" r="19" fill="#287873"/>
+<text x="56" y="384" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">2</text>
+<text x="88" y="385" font-size="24" fill="#18363c" font-weight="650" text-anchor="start">Credible receptor binding</text>
+<text x="46" y="432" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Establish which receptor it contacts.</text>
+<text x="46" y="466" font-size="21" fill="#805e2a" font-weight="650" text-anchor="start">Binding does not establish activation.</text>
+<path d="M280 513V539" fill="none" stroke="#287873" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="24" y="549" width="512" height="169" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<circle cx="56" cy="588" r="19" fill="#287873"/>
+<text x="56" y="595" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">3</text>
+<text x="88" y="596" font-size="24" fill="#18363c" font-weight="650" text-anchor="start">Productive receptor activation</text>
+<text x="46" y="643" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Does it trigger the intended signal?</text>
+<text x="46" y="677" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Test the relevant receptor dependence.</text>
+<path d="M280 724V750" fill="none" stroke="#287873" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="24" y="760" width="512" height="169" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<circle cx="56" cy="799" r="19" fill="#287873"/>
+<text x="56" y="806" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">4</text>
+<text x="88" y="807" font-size="24" fill="#18363c" font-weight="650" text-anchor="start">The target Th17 response</text>
+<text x="46" y="854" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">For example: lower IL-17F and GM-CSF.</text>
+<text x="46" y="888" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Exclude cell death or general dysfunction.</text>
+<path d="M280 935V961" fill="none" stroke="#287873" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="24" y="971" width="512" height="169" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<circle cx="56" cy="1010" r="19" fill="#287873"/>
+<text x="56" y="1017" font-size="21" fill="#fff" font-weight="650" text-anchor="middle">5</text>
+<text x="88" y="1018" font-size="24" fill="#18363c" font-weight="650" text-anchor="start">Benefit in a disease model</text>
+<text x="46" y="1065" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Does it improve a relevant model?</text>
+<text x="46" y="1099" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">A cell readout alone cannot establish this.</text>
+<rect x="24" y="1224" width="512" height="150" rx="14" fill="#e5efeb" stroke="#e5efeb" stroke-width="1.5"/>
+<text x="46" y="1262" font-size="21" fill="#18363c" font-weight="650" text-anchor="start">Each checkpoint needs its own evidence.</text>
+<text x="46" y="1296" font-size="21" fill="#18363c" font-weight="400" text-anchor="start">One level does not establish the next.</text>
+<text x="46" y="1330" font-size="21" fill="#18363c" font-weight="400" text-anchor="start">These are questions, not validated designs.</text>
+<text x="28" y="1410" font-size="19" fill="#536a70" font-weight="400" text-anchor="start">Neither main paper validates an IL-24-like short peptide.</text>
+</g></svg>

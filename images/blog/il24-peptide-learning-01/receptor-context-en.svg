@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1140" viewBox="0 0 560 1140" role="img" aria-labelledby="title desc">
+<title id="title">Two receptor combinations for IL-24</title><desc id="desc">Type I pairs IL-20RA with IL-20RB. Type II pairs IL-22RA1 with IL-20RB. The Th17 paper detected type I subunits but did not establish their necessity by receptor blockade or deletion. Structure 6DF3 describes the type II complex. Shapes are schematic and do not represent molecular geometry.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#287873"/></marker></defs>
+<rect width="560" height="1140" rx="20" fill="#f3f7f6"/>
+<g font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Arial, sans-serif">
+<text x="28" y="49" font-size="27" fill="#18363c" font-weight="700" text-anchor="start">Two receptor combinations for IL-24</text>
+<text x="28" y="84" font-size="20" fill="#536a70" font-weight="400" text-anchor="start">Expression and structure answer different questions.</text>
+<rect x="24" y="125" width="512" height="375" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<text x="46" y="166" font-size="25" fill="#23766c" font-weight="650" text-anchor="start">Type I</text>
+<rect x="200" y="191" width="160" height="54" rx="27" fill="#ddefe8" stroke="#287873" stroke-width="1.5"/>
+<text x="280" y="227" font-size="26" fill="#18363c" font-weight="650" text-anchor="middle">IL-24</text>
+<path d="M235 245L148 292 M325 245L412 292" fill="none" stroke="#7c9d98" stroke-width="3"/>
+<rect x="48" y="292" width="200" height="66" rx="14" fill="#e5edf6" stroke="#c9dcda" stroke-width="1.5"/>
+<rect x="312" y="292" width="200" height="66" rx="14" fill="#fff3dd" stroke="#c9dcda" stroke-width="1.5"/>
+<text x="148" y="334" font-size="25" fill="#18363c" font-weight="650" text-anchor="middle">IL-20RA</text>
+<text x="412" y="334" font-size="25" fill="#18363c" font-weight="650" text-anchor="middle">IL-20RB</text>
+<text x="46" y="403" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Subunits detected in the Th17 study.</text>
+<text x="46" y="434" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">Receptor necessity was not established</text>
+<text x="46" y="465" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">by receptor blockade or deletion.</text>
+<rect x="24" y="530" width="512" height="375" rx="14" fill="#fff" stroke="#c9dcda" stroke-width="1.5"/>
+<text x="46" y="571" font-size="25" fill="#23766c" font-weight="650" text-anchor="start">Type II</text>
+<rect x="200" y="596" width="160" height="54" rx="27" fill="#ddefe8" stroke="#287873" stroke-width="1.5"/>
+<text x="280" y="632" font-size="26" fill="#18363c" font-weight="650" text-anchor="middle">IL-24</text>
+<path d="M235 650L148 697 M325 650L412 697" fill="none" stroke="#7c9d98" stroke-width="3"/>
+<rect x="48" y="697" width="200" height="66" rx="14" fill="#e5edf6" stroke="#c9dcda" stroke-width="1.5"/>
+<rect x="312" y="697" width="200" height="66" rx="14" fill="#fff3dd" stroke="#c9dcda" stroke-width="1.5"/>
+<text x="148" y="739" font-size="25" fill="#18363c" font-weight="650" text-anchor="middle">IL-22RA1</text>
+<text x="412" y="739" font-size="25" fill="#18363c" font-weight="650" text-anchor="middle">IL-20RB</text>
+<text x="46" y="808" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">6DF3 is a structure of this combination.</text>
+<text x="46" y="839" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">It is not a type I structure or a</text>
+<text x="46" y="870" font-size="21" fill="#536a70" font-weight="400" text-anchor="start">validated target for a Th17 peptide.</text>
+<rect x="24" y="938" width="512" height="140" rx="14" fill="#e5efeb" stroke="#e5efeb" stroke-width="1.5"/>
+<text x="46" y="973" font-size="23" fill="#18363c" font-weight="650" text-anchor="start">Both pairs share IL-20RB.</text>
+<text x="46" y="1010" font-size="20" fill="#536a70" font-weight="400" text-anchor="start">Shapes show pairing, not molecular geometry,</text>
+<text x="46" y="1039" font-size="20" fill="#536a70" font-weight="400" text-anchor="start">binding affinity or an active peptide design.</text>
+<text x="28" y="1114" font-size="18" fill="#536a70" font-weight="400" text-anchor="start">Sources: Zhong 2022; Chong 2020; Lubkowski 2018.</text>
+</g></svg>
