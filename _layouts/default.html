@@ -12,7 +12,7 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body class="{% if page.translation_key == 'home' %}site-home{% elsif page.sidebar %}site-with-sidebar{% else %}site-interior{% endif %}">
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}

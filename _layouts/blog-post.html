@@ -1,6 +1,6 @@
 ---
 layout: default
-author_profile: true
+author_profile: false
 ---
 
 {% assign blog_lang = page.lang | default: 'en' %}
@@ -9,8 +9,7 @@ author_profile: true
 {% assign blog_url = '/blog/' %}
 {% if blog_lang == 'zh' %}{% assign blog_url = '/zh/blog/' %}{% endif %}
 
-<div id="main" role="main">
-  {% include sidebar.html %}
+<div id="main" class="blog-reading" role="main">
   <article class="page blog-article" itemscope itemtype="https://schema.org/BlogPosting">
     <div class="page__inner-wrap">
       <header class="blog-article-header">
@@ -35,7 +34,8 @@ author_profile: true
         {% endif %}
       </header>
       <section class="page__content blog-prose" itemprop="articleBody">
-        {{ content }}
+        {% capture table_start %}<div class="blog-table" role="region" tabindex="0" aria-label="{% if blog_lang == 'zh' %}表格，可横向滚动{% else %}Table, scroll horizontally{% endif %}"><table>{% endcapture %}
+        {{ content | replace: '<table>', table_start | replace: '</table>', '</table></div>' }}
       </section>
       <footer class="blog-article-footer">
         <a class="blog-back" href="{{ blog_url | relative_url }}"><span aria-hidden="true">←</span> {{ blog_text.back }}</a>

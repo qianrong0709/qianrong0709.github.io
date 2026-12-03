@@ -9,6 +9,19 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* Reclaim the author column on secondary pages; keep the home and archive layouts. */
+.site-interior #main:not(.site-archive):not(.blog-reading) {
+  > .page, > .archive {
+    float: none;
+    width: 100%;
+    max-width: 960px;
+    margin-inline: auto;
+    padding-inline: 0;
+  }
+  > .archive .list__item { padding-right: 0; }
+  > .page__related { float: none; width: 100%; max-width: 960px; margin-inline: auto; }
+}
+
 html[data-font-style="academic"] body {
   font-family: Georgia, "Times New Roman", Times, serif;
 }
