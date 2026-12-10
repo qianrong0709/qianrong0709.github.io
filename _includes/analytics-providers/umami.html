@@ -1,0 +1,4 @@
+{% assign umami = site.analytics.umami %}
+{% if jekyll.environment == 'production' and umami.website_id != nil and umami.website_id != empty and umami.script_url != nil and umami.script_url != empty %}
+<script defer src="{{ umami.script_url | escape }}" data-website-id="{{ umami.website_id | escape }}" data-domains="{{ umami.domains | escape }}"></script>
+{% endif %}

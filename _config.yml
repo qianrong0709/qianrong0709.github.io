@@ -156,7 +156,12 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  provider               : "umami"
+  umami:
+    # Public tracking settings only. Never put an API key in this file.
+    website_id           : "b8b769f9-56c5-41fb-9afa-9a3f574e24e0"
+    script_url           : "https://cloud.umami.is/script.js"
+    domains              : "qianrong0709.github.io"
   google:
     tracking_id          :
 
